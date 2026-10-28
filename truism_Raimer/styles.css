@@ -1,0 +1,43 @@
+/* Reset margin and padding */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+/* Style for the body to cover the entire screen */
+body, html {
+height: 100%;
+display: flex;
+justify-content: center;
+align-items: flex-end;
+overflow: hidden; /* Disable scrolling */
+	padding-bottom: 5%;
+}
+/* Full-screen video styling */
+.background-video {
+position: absolute; /* Allows positioning of video to cover the entire background */
+top: 0;
+left: 0;
+width: 100vw; /* Full width of the viewport */
+height: 100vh; /* Full height of the viewport */
+object-fit: cover; /* Ensures video covers the whole viewport without distortion */
+z-index: -1; /* Places video behind the text box */
+}
+/* Centered text box styling */
+.text-box {
+    background-color: mediumpurple; /* Background color for text box */
+    color: floralwhite; /* Text color */
+    font-weight: bold; /* Bold text */
+    padding-top: 9px;
+    padding-right: 9px;
+    padding-left: 9px;
+    padding-bottom: 9px; /* Padding inside the text box */
+    border-radius: 61px; /* Rounded corners */
+    text-align: center; /* Center-align text within the box */
+    max-width: 80%; /* Limits the width of the text box */
+    margin-top: -68px;
+    margin-right: -68px;
+    margin-bottom: -68px;
+    margin-left: -68px;
+    font-family: "Snowburst One", system-ui;
+}
